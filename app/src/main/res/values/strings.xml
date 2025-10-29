@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Postest4</string>
+
+    <string-array name="jenis_kelamin_array">
+        <item>Laki-Laki</item>
+        <item>Perempuan</item>
+    </string-array>
+
+    <string-array name="status_pernikahan_array">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+        <item>Cerai</item>
+    </string-array>
+</resources>
